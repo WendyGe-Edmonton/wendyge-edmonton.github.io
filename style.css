@@ -1,0 +1,260 @@
+/* ===== Wendy Ge portfolio — starter styles =====
+   Change the colors here to make the site your own. */
+
+:root {
+  --color-primary: #1f4e79;   /* deep blue */
+  --color-accent: #2a9d8f;    /* teal */
+  --color-text: #222222;
+  --color-muted: #5a6b7a;
+  --color-bg: #ffffff;
+  --color-section-alt: #f4f7fa;
+  --color-border: #dde5ec;
+  --max-width: 880px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===== Header / navigation ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  background: var(--color-primary);
+  z-index: 10;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 56px;
+}
+
+.nav-brand {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.98rem;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #bfe3dd;
+  text-decoration: underline;
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* ===== Sections ===== */
+.section {
+  padding: 44px 0 8px;
+}
+
+.section h2 {
+  color: var(--color-primary);
+  border-bottom: 3px solid var(--color-accent);
+  padding-bottom: 6px;
+  margin-bottom: 22px;
+}
+
+/* ===== Hero (About) ===== */
+.hero {
+  text-align: center;
+  padding-top: 56px;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  margin: 0 0 6px;
+  color: var(--color-primary);
+}
+
+.hero-title {
+  font-size: 1.15rem;
+  color: var(--color-muted);
+  margin: 0 0 18px;
+}
+
+.hero p {
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-actions {
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid var(--color-primary);
+  border-radius: 6px;
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: var(--color-section-alt);
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+/* ===== Experience / projects ===== */
+.job,
+.project {
+  background: var(--color-section-alt);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin-bottom: 16px;
+}
+
+.job-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.job h3,
+.project h3 {
+  margin: 0 0 8px;
+  color: var(--color-primary);
+}
+
+.job-dates {
+  color: var(--color-muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.job ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+/* ===== Skills ===== */
+.skill-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+}
+
+.skill-list li {
+  background: var(--color-primary);
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 0.92rem;
+}
+
+.note {
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+/* ===== Education / contact ===== */
+.education-list {
+  padding-left: 20px;
+}
+
+a {
+  color: var(--color-primary);
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  margin-top: 56px;
+  background: var(--color-primary);
+  color: #ffffff;
+  text-align: center;
+  padding: 18px 0;
+}
+
+/* ===== Small screens (phones) ===== */
+@media (max-width: 680px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 56px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--color-primary);
+    padding: 10px 20px 16px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li {
+    padding: 8px 0;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
