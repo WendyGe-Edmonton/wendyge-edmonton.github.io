@@ -258,3 +258,11 @@ a {
     font-size: 2rem;
   }
 }
+.profile-photo {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 1rem;
+}
